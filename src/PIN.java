@@ -29,7 +29,7 @@ public class PIN {
     }
     public boolean isLocked(){
          long CurrentTime = System.currentTimeMillis();
-        return CurrentTime-this.lastActive>10000;
+        return CurrentTime-this.lastActive>120000;
     }
    
     
